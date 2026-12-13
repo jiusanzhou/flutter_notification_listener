@@ -1,3 +1,9 @@
+## 2.0.0
+
+- **BREAKING**: Updates the minimum supported SDK version to Flutter 3.44/Dart 3.12.
+- **BREAKING**: Migrates to built-in Kotlin by removing the `kotlin-android` plugin application, the `kotlin-stdlib` dependency, and the redundant `sourceSets` declaration, for Android Gradle Plugin (AGP) 9.0 compatibility (#64).
+- Migrates the example app to AGP 9.3.1/Gradle 9.5.0 and enables built-in Kotlin (`android.builtInKotlin=true`).
+
 ## 1.4.0
 
 - feat: add Android 14 (API 34) support
